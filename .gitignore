@@ -1,0 +1,9 @@
+reports/*
+!reports/.gitkeep
+!reports/sample_risk_register.md
+!reports/sample_risk_register.json
+__pycache__/
+*.pyc
+.venv/
+.env
+

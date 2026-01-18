@@ -1,0 +1,48 @@
+[
+  {
+    "asset": "Linux Authentication System",
+    "threat": "Brute-force attack",
+    "vulnerability": "Weak password policy and exposed SSH service",
+    "impact": 5,
+    "likelihood": 4,
+    "risk_owner": "IT Security Manager",
+    "treatment": "MITIGATE",
+    "existing_controls": [
+      "SSH service enabled",
+      "Password authentication allowed"
+    ],
+    "recommended_controls": [
+      "Disable root login over SSH",
+      "Enable key-based authentication",
+      "Implement fail2ban"
+    ]
+  },
+  {
+    "asset": "Customer Data Server",
+    "threat": "Unauthorized access",
+    "vulnerability": "Firewall not enabled",
+    "impact": 5,
+    "likelihood": 3,
+    "existing_controls": [],
+    "recommended_controls": [
+      "Enable firewall",
+      "Restrict inbound traffic",
+      "Network segmentation"
+    ]
+  },
+  {
+    "asset": "Patch Management Process",
+    "threat": "Exploitation of known vulnerabilities",
+    "vulnerability": "Automatic updates disabled",
+    "impact": 4,
+    "likelihood": 3,
+    "existing_controls": [
+      "Manual patching"
+    ],
+    "recommended_controls": [
+      "Enable unattended upgrades",
+      "Patch management policy"
+    ]
+  }
+]
+
